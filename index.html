@@ -7,7 +7,7 @@
 <meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0F1317">
 <meta name="theme-color" media="(prefers-color-scheme: light)" content="#F2F1EC">
 
-<title>Gustavo Henrick, Desenvolvedor Backend e Full Stack · Node.js, TypeScript e Python</title>
+<title>Gustavo Henrick, Desenvolvedor Backend e Full Stack: Node.js, TypeScript e Python</title>
 <meta name="description" content="Desenvolvedor backend e full stack em São Paulo. Trabalho no sistema de caixa de uma grande varejista e construo um sistema de pedidos com IA para lojas de comida. Node.js, TypeScript, NestJS, React, Python e PostgreSQL.">
 <link rel="canonical" href="https://eoguuga.github.io/portfolio/">
 
@@ -15,14 +15,14 @@
 <meta property="og:locale" content="pt_BR">
 <meta property="og:locale:alternate" content="en_US">
 <meta property="og:site_name" content="Gustavo Henrick">
-<meta property="og:title" content="Gustavo Henrick, Desenvolvedor Backend e Full Stack · Node.js, TypeScript e Python">
+<meta property="og:title" content="Gustavo Henrick, Desenvolvedor Backend e Full Stack: Node.js, TypeScript e Python">
 <meta property="og:description" content="Trabalho no sistema de caixa de uma grande varejista e construo um sistema de pedidos com IA. Aqui tem o que eu já fiz e um caça-bug: um teste que passa e não testa nada.">
 <meta property="og:url" content="https://eoguuga.github.io/portfolio/">
 <meta property="og:image" content="https://eoguuga.github.io/portfolio/og.png?v=2">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Gustavo Henrick, Desenvolvedor Backend e Full Stack · Node.js, TypeScript e Python">
+<meta name="twitter:title" content="Gustavo Henrick, Desenvolvedor Backend e Full Stack: Node.js, TypeScript e Python">
 <meta name="twitter:description" content="O que eu já fiz, e um caça-bug: um teste que passa e não testa nada.">
 <meta name="twitter:image" content="https://eoguuga.github.io/portfolio/og.png?v=2">
 
@@ -53,7 +53,7 @@
   --linha:#DBDBD2;
   --acc:#1E7A4B;
   --erro:#B23A2A;
-  --code-bg:#12161C; --code-tx:#C9D2DC; --code-mut:#718091;
+  --code-bg:#12161C; --code-tx:#C9D2DC; --code-mut:#8494A6;
   --code-ok:#59C98A; --code-erro:#F07C6C; --code-str:#C8A96E;
   --sombra:0 1px 3px rgba(20,24,30,.08);
 }
@@ -125,9 +125,8 @@ section{scroll-margin-top:56px}
 .lateral .foco{margin-top:10px;font-size:.95rem;color:var(--mut)}
 .lateral .tese{
   margin-top:18px;font-weight:600;font-size:.97rem;
-  border-left:3px solid var(--erro);padding-left:14px;
 }
-.lateral .local{margin-top:14px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--mut)}
+.lateral .local{margin-top:14px;font-size:.95rem;color:var(--mut)}
 
 /* Controles no topo: o idioma é a primeira coisa que um visitante
    estrangeiro procura, então tem peso de controle. O tema fica discreto. */
@@ -144,14 +143,9 @@ html.js .idioma:hover{background:var(--acc);color:var(--pag)}
 html.js .idioma svg{flex:none}
 
 nav.indice{margin-top:34px}
-nav.indice a{
-  display:flex;align-items:center;gap:12px;
-  padding:7px 0;text-decoration:none;color:var(--mut);
-  font-size:13px;letter-spacing:.16em;text-transform:uppercase;font-weight:600;
-}
-nav.indice a::before{content:"";width:28px;height:1.5px;background:var(--mut);transition:width .25s ease,background .25s ease}
-nav.indice a:hover,nav.indice a.ativa{color:var(--tinta)}
-nav.indice a:hover::before,nav.indice a.ativa::before{width:56px;background:var(--tinta)}
+nav.indice a{display:block;width:fit-content;padding:5px 0;text-decoration:none;color:var(--mut)}
+nav.indice a:hover{color:var(--tinta)}
+nav.indice a.ativa{color:var(--tinta);font-weight:650}
 @media (max-width:1079px){nav.indice{display:none}}
 
 /* Bloco de contato: e-mail como ação principal, redes com peso secundário.
@@ -209,51 +203,32 @@ html.js .tecla{
 .tecla[aria-pressed="true"]{color:var(--tinta);border-color:var(--acc)}
 
 /* ---------- conteúdo ---------- */
-/* Hierarquia em três degraus bem separados: rótulo pequeno e espaçado,
-   título grande, corpo normal. Antes o rótulo e o h2 tinham escala parecida
-   e as seções se atropelavam. */
-.rotulo{font-family:'Cascadia Mono','Consolas',monospace;font-size:11.5px;letter-spacing:.24em;text-transform:uppercase;color:var(--acc);font-weight:700}
-section+section{margin-top:132px}
-section h2{font-size:clamp(1.6rem,2.7vw,2rem);line-height:1.15;letter-spacing:-.01em;margin:12px 0 28px}
+section+section{margin-top:104px}
+section h2{font-size:clamp(1.6rem,2.7vw,2rem);line-height:1.15;letter-spacing:-.01em;margin:0 0 24px}
 .conteudo p+p{margin-top:14px}
 .suave{color:var(--mut)}
 
 /* projetos */
-.cartao{
-  border:1px solid var(--linha);border-radius:10px;background:var(--painel);
-  padding:20px 22px;box-shadow:var(--sombra);
-}
-.cartao+.cartao{margin-top:14px}
-.cartao .origem{font-size:13px;color:var(--mut)}
-.cartao h3{font-size:1.12rem;margin:4px 0 8px}
+.cartao{border-top:1px solid var(--linha);padding:26px 0}
+.cartao .origem{font-size:.92rem;color:var(--mut)}
+.cartao h3{font-size:1.25rem;line-height:1.3;margin:3px 0 10px}
 .cartao .nums{margin-top:10px;font-weight:650;font-variant-numeric:tabular-nums}
-.cartao .nums::before{content:"▮ ";color:var(--acc)}
-.cartao.principal{border-left:4px solid var(--acc);padding:24px 26px}
-.cartao.principal h3{font-size:1.32rem}
 .cartao.compacto{padding:15px 18px}
 .cartao.compacto h3{font-size:1rem}
 .cartao.compacto p{font-size:.95rem;color:var(--mut)}
-.ia-box{
-  border:1px solid var(--linha);border-left:3px solid var(--acc);border-radius:8px;
-  padding:12px 16px;margin-top:12px;font-size:.97rem;
-}
-.ia-box .ia-rotulo{
-  font-family:'Cascadia Mono','Consolas',monospace;font-size:11px;
-  letter-spacing:.18em;text-transform:uppercase;color:var(--acc);margin-bottom:6px;
-}
+.ia-box{margin-top:18px}
+.ia-box .ia-rotulo{font-weight:650;margin-bottom:4px}
+.ia-box .ia-rotulo+p{margin-top:0}
 .selo{
   display:inline-block;font-size:10.5px;font-weight:800;letter-spacing:.12em;
   text-transform:uppercase;color:var(--acc);border:1px solid currentColor;
   border-radius:4px;padding:1px 8px;vertical-align:2px;margin-left:8px;
 }
 .stack-mini{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin-top:12px}
-.stack-mini li{font-family:'Cascadia Mono','Consolas',monospace;font-size:12px;border:1px solid var(--linha);border-radius:5px;padding:2px 8px;color:var(--mut)}
+.stack-mini li{font-size:.88rem;border:1px solid var(--linha);border-radius:6px;padding:2px 9px;color:var(--mut)}
 
-.privado{
-  display:flex;gap:12px;align-items:flex-start;
-  border:1px dashed var(--mut);border-radius:10px;
-  padding:14px 18px;margin-top:18px;font-size:.97rem;
-}
+.privado{display:flex;gap:12px;align-items:flex-start;padding:2px 0 26px;color:var(--mut)}
+.privado svg{flex:none;margin-top:5px}
 .privado svg{flex:none;margin-top:4px}
 .privado p{margin:0}
 .privado+.cartao{margin-top:18px}
@@ -304,7 +279,7 @@ html:not(.jogo) .caca .instrucao,html:not(.jogo) .caca .acoes{display:none}
   border-radius:8px;padding:10px 18px;border:1px solid transparent;cursor:pointer;
   font-family:inherit;
 }
-.botao.cheio{background:var(--acc);color:#fff}
+.botao.cheio{background:var(--acc);color:var(--pag)}
 .botao.borda{border-color:var(--linha);color:var(--tinta);background:transparent}
 .botao.borda:hover{border-color:var(--acc)}
 .botao[aria-disabled="true"]{opacity:.5;cursor:not-allowed;pointer-events:none}
@@ -338,14 +313,14 @@ html:not(.jogo) .caca .instrucao,html:not(.jogo) .caca .acoes{display:none}
   margin-left:10px;font-size:12.5px;white-space:nowrap;
   color:var(--mut);text-decoration:underline;text-underline-offset:3px;
 }
-.verif::after{content:" \2197";text-decoration:none}
+.verif::after{content:"";text-decoration:none}
 .verif:hover{color:var(--tinta)}
 
 /* stack */
-.grupo-stack{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:14px}
-.grupo-stack h3{font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--mut);margin-bottom:8px}
+.grupo-stack{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:26px 18px}
+.grupo-stack h3{font-size:1rem;margin-bottom:6px}
 .grupo-stack ul{list-style:none}
-.grupo-stack li{padding:2px 0;font-size:15px}
+.grupo-stack li{padding:2px 0;font-size:15px;color:var(--mut)}
 
 footer{margin-top:84px;padding:20px 0 8px;border-top:1px solid var(--linha);color:var(--mut);font-size:13.5px}
 footer p+p{margin-top:6px}
@@ -392,8 +367,8 @@ footer p+p{margin-top:6px}
       <p class="foco" data-l="en" lang="en">I work on the point-of-sale system of a major retailer. If it fails, the checkout line stops.</p>
       <p class="tese" data-l="pt" lang="pt-BR">Teste passando não garante que funciona. Eu procuro o erro que passa no teste e aparece para o cliente.</p>
       <p class="tese" data-l="en" lang="en">A passing test doesn’t mean it works. I look for the bug that gets past the test and shows up for the customer.</p>
-      <p class="local" data-l="pt" lang="pt-BR">São Paulo, Brasil · UTC−3</p>
-      <p class="local" data-l="en" lang="en">São Paulo, Brazil · UTC−3</p>
+      <p class="local" data-l="pt" lang="pt-BR">São Paulo, Brasil (UTC−3)</p>
+      <p class="local" data-l="en" lang="en">São Paulo, Brazil (UTC−3)</p>
 
       <nav class="indice" id="indice">
         <a href="#sobre"><span data-l="pt" lang="pt-BR">Sobre</span><span data-l="en" lang="en">About</span></a>
@@ -413,7 +388,7 @@ footer p+p{margin-top:6px}
       <pre class="isca-cod" data-l="en" lang="en" id="isca-en">  } catch (err) {
     if (!process.env.CI) throw err;
     logger.warn('integration stack unavailable', err);</pre>
-      <p class="isca-l"><span data-l="pt" lang="pt-BR">achar o motivo ↓</span><span data-l="en" lang="en">find out why ↓</span></p>
+      <p class="isca-l"><span data-l="pt" lang="pt-BR">achar o motivo</span><span data-l="en" lang="en">find out why</span></p>
     </a>
 
     <div class="canais">
@@ -445,41 +420,41 @@ footer p+p{margin-top:6px}
   <main class="conteudo" id="conteudo">
 
     <section id="sobre">
-      <p class="rotulo"><span data-l="pt" lang="pt-BR">sobre</span><span data-l="en" lang="en">about</span></p>
       <h2 data-l="pt" lang="pt-BR">O que eu faço</h2>
       <h2 data-l="en" lang="en">What I do</h2>
 
-      <p data-l="pt" lang="pt-BR">Sou desenvolvedor backend e trabalho no sistema de caixa de uma grande varejista, pela Diebold Nixdorf. Lá eu cuido de duas coisas: estou passando uma parte da venda que tem mais de dez anos para Node.js e TypeScript, e fiz a ferramenta que testa o caixa sozinha.</p>
-      <p data-l="en" lang="en">I’m a backend developer working on the point-of-sale system of a major Brazilian retailer, through Diebold Nixdorf. I look after two things there: I’m moving a part of the sale that is more than ten years old to Node.js and TypeScript, and I built the tool that tests the register by itself.</p>
+      <p data-l="pt" lang="pt-BR">Sou desenvolvedor backend e trabalho no sistema de caixa de uma grande varejista, pela Diebold Nixdorf. Lá eu faço duas coisas. Uma é desenvolver: reescrevi como microsserviço uma parte da venda que tem mais de dez anos, sem mudar nada para quem opera o caixa. A outra é automatizar os testes.</p>
+      <p data-l="en" lang="en">I’m a backend developer working on the point-of-sale system of a major Brazilian retailer, through Diebold Nixdorf. I do two things there. One is development: I rewrote a part of the sale that is more than ten years old as a microservice, without changing anything for the cashier. The other is test automation.</p>
 
-      <p data-l="pt" lang="pt-BR">Testar o caixa era repetir tudo na mão. Agora os testes rodam em segundo plano, e o pessoal do QA monta os próprios sem precisar programar.</p>
-      <p data-l="en" lang="en">Testing the register used to mean repeating everything by hand. Now the tests run in the background, and the QA team puts together its own without coding.</p>
+      <p data-l="pt" lang="pt-BR">Testar uma versão inteira do caixa na mão levava mais ou menos uma semana. Fiz a ferramenta que repete esses testes, e hoje o pessoal do QA monta os próprios sem precisar programar. Fiz também os testes do sistema que a matriz e as lojas usam. Eles rodam de madrugada, e de manhã o resultado já está pronto.</p>
+      <p data-l="en" lang="en">Testing a whole version of the register by hand took about a week. I built the tool that repeats those tests, and today the QA team puts together its own without coding. I also built the tests for the system that head office and the stores use. They run overnight, and by morning the results are ready.</p>
 
       <p data-l="pt" lang="pt-BR">Fora do trabalho, tenho um projeto meu: um sistema de pedidos para lojas de comida, com cardápio online, Pix e um robô de WhatsApp com IA. Antes de trabalhar com software, cuidei dos produtos e do dinheiro de uma doceria. Ajuda muito conhecer o outro lado do balcão.</p>
       <p data-l="en" lang="en">Outside work I have a project of my own: an ordering system for food shops, with an online menu, Pix payments and a WhatsApp assistant that uses AI. Before I worked with software I managed the products and the money of a small sweets shop. It helps a lot to know the other side of the counter.</p>
 
-      <p data-l="pt" lang="pt-BR">Programo com IA todos os dias. Ela me deixa bem mais rápido, mas quem decide o que entra sou eu.</p>
-      <p data-l="en" lang="en">I write code with AI every day. It makes me a lot faster, but I’m the one who decides what gets in.</p>
+      <p data-l="pt" lang="pt-BR">Nesse projeto eu programo com agentes de IA. Hoje é mais no Claude Code, e já usei bastante Cursor, Copilot, Codex, Gemini, Antigravity e Ollama. Eles me deixam bem mais rápido, mas quem decide o que entra sou eu.</p>
+      <p data-l="en" lang="en">On that project I code with AI agents. These days it’s mostly Claude Code, and I’ve used Cursor, Copilot, Codex, Gemini, Antigravity, and Ollama a lot. They make me much faster, but I’m the one who decides what gets in.</p>
 
       <p data-l="pt" lang="pt-BR">Mais abaixo tem um <a href="#caca-bug">caça-bug</a>. É um problema de verdade que eu encontrei: o teste passava e não testava nada.</p>
       <p data-l="en" lang="en">Further down there is a <a href="#caca-bug">bug hunt</a>. It’s a real problem I found: the test passed and tested nothing.</p>
     </section>
 
     <section id="projetos">
-      <p class="rotulo"><span data-l="pt" lang="pt-BR">projetos</span><span data-l="en" lang="en">work</span></p>
       <h2 data-l="pt" lang="pt-BR">O que já construí</h2>
       <h2 data-l="en" lang="en">What I have built</h2>
 
-      <article class="cartao principal">
+      <article class="cartao">
         <p class="origem">
-          <span data-l="pt" lang="pt-BR">Decision Group, alocado na Diebold Nixdorf · set/2025 até hoje</span>
-          <span data-l="en" lang="en">Decision Group, on assignment at Diebold Nixdorf · Sep 2025 to present</span>
+          <span data-l="pt" lang="pt-BR">Decision Group, alocado na Diebold Nixdorf, desde set/2025</span>
+          <span data-l="en" lang="en">Decision Group, on assignment at Diebold Nixdorf, since Sep 2025</span>
         </p>
-        <h3 data-l="pt" lang="pt-BR">Uma parte antiga da venda, refeita em microsserviços</h3>
-        <h3 data-l="en" lang="en">An old part of the sale, rebuilt as microservices</h3>
-        <p data-l="pt" lang="pt-BR">Essa parte tem mais de dez anos e continua em produção nas lojas de uma grande varejista. Estou passando para microsserviços em Node.js, TypeScript e Fastify. A regra é trocar tudo por dentro sem mudar nada na tela de quem opera o caixa. As regras da venda ficam separadas do banco e da tela (arquitetura hexagonal), e a cada mudança eu confiro a tela de verdade, com foto.</p>
-        <p data-l="en" lang="en">This part is more than ten years old and still in production in the stores of a major Brazilian retailer. I’m moving it to microservices in Node.js, TypeScript, and Fastify. The rule is to change everything inside without changing anything on the cashier’s screen. The sale rules are kept apart from the database and the screen (hexagonal architecture), and after each change I check the real screen, with a screenshot.</p>
-        <ul class="stack-mini"><li>Node.js 22</li><li>TypeScript</li><li>Fastify</li><li>PostgreSQL</li><li>Redis</li><li>Docker</li><li>Jest</li></ul>
+        <h3 data-l="pt" lang="pt-BR">Uma parte antiga da venda, refeita como microsserviço</h3>
+        <h3 data-l="en" lang="en">An old part of the sale, rebuilt as a microservice</h3>
+        <p data-l="pt" lang="pt-BR">Essa parte tem mais de dez anos e continua em produção nas lojas de uma grande varejista. Reescrevi um trecho dela como microsserviço, em Node.js, TypeScript e Fastify. São as APIs REST que identificam o cliente, registram e cancelam item, somam a compra e fecham a venda. As regras ficam separadas do banco e da tela (arquitetura hexagonal), e a tela do caixa, em Angular, passou a chamar essas APIs.</p>
+        <p data-l="en" lang="en">This part is more than ten years old and still in production in the stores of a major Brazilian retailer. I rewrote a piece of it as a microservice in Node.js, TypeScript, and Fastify. These are the REST APIs that identify the customer, register and cancel items, add up the purchase, and close the sale. The rules are kept apart from the database and the screen (hexagonal architecture), and the register screen, in Angular, now calls those APIs.</p>
+        <p data-l="pt" lang="pt-BR">A regra era trocar tudo por dentro sem mudar nada para quem opera o caixa. Por isso comparei a tela antiga com a nova, lado a lado, e cobri o serviço com testes unitários e testes de API. Cada mudança no caixa passa pela revisão de colegas antes de entrar.</p>
+        <p data-l="en" lang="en">The rule was to change everything inside without changing anything for the cashier. So I compared the old screen and the new one side by side, and covered the service with unit tests and API tests. Every change to the register is reviewed by teammates before it gets in.</p>
+        <ul class="stack-mini"><li>Node.js</li><li>TypeScript</li><li>Fastify</li><li>Angular</li><li>PostgreSQL</li><li>Redis</li><li>Docker</li><li>Jest</li></ul>
       </article>
 
       <article class="cartao">
@@ -487,11 +462,23 @@ footer p+p{margin-top:6px}
           <span data-l="pt" lang="pt-BR">Decision Group, alocado na Diebold Nixdorf</span>
           <span data-l="en" lang="en">Decision Group, on assignment at Diebold Nixdorf</span>
         </p>
-        <h3 data-l="pt" lang="pt-BR">A ferramenta que testa o caixa sozinha</h3>
-        <h3 data-l="en" lang="en">The tool that tests the register by itself</h3>
-        <p data-l="pt" lang="pt-BR">Testar uma versão nova do caixa era repetir tudo na mão. Fiz em Python uma ferramenta que roda sozinha 67 fluxos de venda, recebimento e relatório e confere o resultado no banco de dados. Fiz também um editor para o QA montar os testes sem programar. O time parou de repetir passo e passou a olhar o que deu errado.</p>
-        <p data-l="en" lang="en">Testing a new version of the register meant repeating everything by hand. I built a tool in Python that runs 67 sale, payment, and report flows by itself and checks the result in the database. I also built an editor so QA can put tests together without coding. The team stopped repeating steps and started looking at what went wrong.</p>
+        <h3 data-l="pt" lang="pt-BR">A ferramenta que repete os testes do caixa</h3>
+        <h3 data-l="en" lang="en">The tool that repeats the register tests</h3>
+        <p data-l="pt" lang="pt-BR">Testar uma versão inteira do caixa na mão levava mais ou menos uma semana. Fiz em Python e Selenium uma ferramenta que roda 67 fluxos de venda, recebimento e relatório, com dinheiro, cartão e PIX, e confere valores e impostos no banco de dados. Fiz também um editor para o QA montar os testes sem programar. O time parou de repetir passo e passou a olhar o que deu errado.</p>
+        <p data-l="en" lang="en">Testing a whole version of the register by hand took about a week. I built a tool in Python and Selenium that runs 67 sale, bill payment, and report flows, with cash, card, and PIX, and checks amounts and taxes in the database. I also built an editor so QA can put tests together without coding. The team stopped repeating steps and started looking at what went wrong.</p>
         <ul class="stack-mini"><li>Python</li><li>Selenium</li><li>SSH</li><li>SQLite</li><li>SQL</li></ul>
+      </article>
+
+      <article class="cartao">
+        <p class="origem">
+          <span data-l="pt" lang="pt-BR">Decision Group, alocado na Diebold Nixdorf</span>
+          <span data-l="en" lang="en">Decision Group, on assignment at Diebold Nixdorf</span>
+        </p>
+        <h3 data-l="pt" lang="pt-BR">Os testes que rodam de madrugada</h3>
+        <h3 data-l="en" lang="en">The tests that run overnight</h3>
+        <p data-l="pt" lang="pt-BR">Depois fiz os testes de regressão do sistema web de retaguarda, onde a matriz e as lojas fazem cadastro e tiram relatório. São mais de 1.200 testes ponta a ponta, em Playwright e TypeScript. A maior parte roda toda madrugada, e de manhã o resultado já está no Jira. Eles pegam o erro antes de a versão chegar à loja.</p>
+        <p data-l="en" lang="en">Then I built the regression tests for the back-office web system, where head office and the stores keep their records and pull reports. That’s more than 1,200 end-to-end tests in Playwright and TypeScript. Most of them run every night, and by morning the results are in Jira. They catch the error before the version gets to the store.</p>
+        <ul class="stack-mini"><li>Playwright</li><li>TypeScript</li><li>Jenkins</li><li>Docker</li><li>Jira</li></ul>
       </article>
 
       <div class="privado">
@@ -499,14 +486,14 @@ footer p+p{margin-top:6px}
           <rect x="4" y="10" width="16" height="10" rx="2" stroke="currentColor" stroke-width="2"/>
           <path d="M8 10V7a4 4 0 0 1 8 0v3" stroke="currentColor" stroke-width="2"/>
         </svg>
-        <p data-l="pt" lang="pt-BR">O código desses dois trabalhos é da empresa e do cliente dela, então não posso mostrar. Mas conto com gosto como foi feito e o que deu errado no caminho.</p>
-        <p data-l="en" lang="en">The code of these two jobs belongs to the company and its client, so I can’t show it. I’m happy to tell you how it was done and what went wrong along the way.</p>
+        <p data-l="pt" lang="pt-BR">O código desses três trabalhos é da empresa e do cliente dela, então não posso mostrar. Mas conto com gosto como foi feito e o que deu errado no caminho.</p>
+        <p data-l="en" lang="en">The code of these three jobs belongs to the company and its client, so I can’t show it. I’m happy to tell you how it was done and what went wrong along the way.</p>
       </div>
 
       <article class="cartao">
         <p class="origem">
-          <span data-l="pt" lang="pt-BR">projeto próprio · nov/2025 até hoje</span>
-          <span data-l="en" lang="en">own project · Nov 2025 to present</span>
+          <span data-l="pt" lang="pt-BR">Projeto próprio, desde nov/2025</span>
+          <span data-l="en" lang="en">My own project, since Nov 2025</span>
         </p>
         <h3 data-l="pt" lang="pt-BR">Sistema de pedidos para lojas de comida</h3>
         <h3 data-l="en" lang="en">Ordering system for food shops</h3>
@@ -517,12 +504,12 @@ footer p+p{margin-top:6px}
           <span data-l="en" lang="en">In testing. The first shop should start in 2027.</span>
         </p>
         <div class="ia-box">
-          <p class="ia-rotulo"><span data-l="pt" lang="pt-BR">ia no produto</span><span data-l="en" lang="en">ai in the product</span></p>
+          <p class="ia-rotulo"><span data-l="pt" lang="pt-BR">A IA no produto</span><span data-l="en" lang="en">AI in the product</span></p>
           <p data-l="pt" lang="pt-BR">A IA conversa bem, mas às vezes inventa um preço com toda a certeza do mundo. A saída foi separar as coisas: o LLM entende o que a pessoa quer, e quem responde preço, estoque e pagamento é o código, com o que está no banco.</p>
           <p data-l="en" lang="en">The AI talks well, but sometimes it makes up a price with total confidence. The way out was to split the work: the LLM understands what the person wants, and the code answers price, stock, and payment from the database.</p>
         </div>
         <div class="ia-box">
-          <p class="ia-rotulo"><span data-l="pt" lang="pt-BR">como eu programo</span><span data-l="en" lang="en">how I code</span></p>
+          <p class="ia-rotulo"><span data-l="pt" lang="pt-BR">Como eu programo</span><span data-l="en" lang="en">How I code</span></p>
           <p data-l="pt" lang="pt-BR">Uso agentes de IA, no Claude Code, e eles escrevem boa parte do código. Um escreve, e outro revisa sem ter escrito. Eu decido o que o sistema faz, testo como se fosse o dono da loja e escolho o que entra.</p>
           <p data-l="en" lang="en">I use AI agents, in Claude Code, and they write much of the code. One writes, and another reviews without having written it. I decide what the system does, test it as if I owned the shop, and choose what gets in.</p>
         </div>
@@ -531,8 +518,8 @@ footer p+p{margin-top:6px}
 
       <article class="cartao">
         <p class="origem">
-          <span data-l="pt" lang="pt-BR">clientes · ago/2026 até hoje</span>
-          <span data-l="en" lang="en">clients · Aug 2026 to present</span>
+          <span data-l="pt" lang="pt-BR">Clientes, desde ago/2026</span>
+          <span data-l="en" lang="en">Clients, since Aug 2026</span>
         </p>
         <h3 data-l="pt" lang="pt-BR">Sites para pequenos negócios</h3>
         <h3 data-l="en" lang="en">Websites for small businesses</h3>
@@ -543,11 +530,23 @@ footer p+p{margin-top:6px}
         <p><a href="https://eoguuga.github.io/franca-pipas/">França Pipas</a>, <a href="https://eoguuga.github.io/emilly-graziela/">Emilly Graziela</a>, <a href="https://eoguuga.github.io/loucas-por-brigadeiro/">Loucas por Brigadeiro</a> <span data-l="pt" lang="pt-BR">e</span><span data-l="en" lang="en">and</span> <a href="https://amandavilar.com.br/">Amanda Vilar</a></p>
         <ul class="stack-mini"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>GitHub Pages</li></ul>
       </article>
+
+      <article class="cartao">
+        <p class="origem">
+          <span data-l="pt" lang="pt-BR">Projeto próprio, com o código aberto</span>
+          <span data-l="en" lang="en">My own project, with open code</span>
+        </p>
+        <h3 data-l="pt" lang="pt-BR">DevFinder, uma busca que entende a frase</h3>
+        <h3 data-l="en" lang="en">DevFinder, a search that understands the sentence</h3>
+        <p data-l="pt" lang="pt-BR">Você escreve algo como “someone who teaches React and CSS”, e ele acha a pessoa pelo sentido, mesmo quando essas palavras não estão no perfil dela. A frase e os perfis viram vetores (embeddings), e a busca traz os mais próximos. É uma demonstração, com uma amostra de dez perfis públicos do GitHub.</p>
+        <p data-l="en" lang="en">You write something like “someone who teaches React and CSS”, and it finds the person by meaning, even when those words aren’t in their profile. The sentence and the profiles become vectors (embeddings), and the search brings the closest ones. It’s a demonstration, with a sample of ten public GitHub profiles.</p>
+        <p><a href="https://devfinder-3w8r.onrender.com/"><span data-l="pt" lang="pt-BR">Abrir o DevFinder</span><span data-l="en" lang="en">Open DevFinder</span></a>, <a href="https://github.com/eoGuuga/devfinder"><span data-l="pt" lang="pt-BR">código da API</span><span data-l="en" lang="en">API code</span></a> <span data-l="pt" lang="pt-BR">e</span><span data-l="en" lang="en">and</span> <a href="https://github.com/eoGuuga/devfinder-frontend"><span data-l="pt" lang="pt-BR">código da tela</span><span data-l="en" lang="en">screen code</span></a></p>
+        <ul class="stack-mini"><li>Python</li><li>FastAPI</li><li>Pinecone</li><li>React</li><li>Pytest</li><li>Vitest</li></ul>
+      </article>
     </section>
 
     <!-- ==================== momento 1: caça-bug ==================== -->
     <section id="caca-bug" class="caca revelado">
-      <p class="rotulo"><span data-l="pt" lang="pt-BR">caça-bug</span><span data-l="en" lang="en">bug hunt</span></p>
       <p class="chamada" data-l="pt" lang="pt-BR">Esse teste está verde e não testa nada. Acha o motivo.</p>
       <p class="chamada" data-l="en" lang="en">This test suite is green and tests nothing. Find out why.</p>
       <p class="instrucao" data-l="pt" lang="pt-BR">Clique na linha onde o problema mora. Dá para
@@ -561,11 +560,11 @@ footer p+p{margin-top:6px}
       <div class="editor">
         <p class="aba">
           <span id="aba-arq"><span data-l="pt" lang="pt-BR">pagamentos.integration.spec.ts</span><span data-l="en" lang="en">payments.integration.spec.ts</span></span>
-          · <span id="badge-suite">1 passed, 1 total ✓</span>
+          <span id="badge-suite">1 passed, 1 total ✓</span>
         </p>
-        <ol class="codigo" id="codigo">
+        <ol class="codigo" id="codigo" tabindex="0">
           <li><button class="linha" type="button" disabled>let service: PaymentService | undefined;</button></li>
-          <li><button class="linha" type="button" disabled> </button></li>
+          <li><button class="linha" type="button" disabled aria-label="…"> </button></li>
           <li><button class="linha" type="button" disabled>beforeAll(async () =&gt; {</button></li>
           <li><button class="linha" type="button" disabled>  try {</button></li>
           <li><button class="linha" type="button" disabled>    service = (await createApp()).get(PaymentService);</button></li>
@@ -574,11 +573,11 @@ footer p+p{margin-top:6px}
           <li><button class="linha" type="button" disabled>    logger.warn(<span class="st" data-l="pt" lang="pt-BR">'stack de integração indisponível'</span><span class="st" data-l="en" lang="en">'integration stack unavailable'</span>, err);</button></li>
           <li><button class="linha" type="button" disabled>  }</button></li>
           <li><button class="linha" type="button" disabled>});</button></li>
-          <li><button class="linha" type="button" disabled> </button></li>
+          <li><button class="linha" type="button" disabled aria-label="…"> </button></li>
           <li><button class="linha" type="button" disabled><span class="cm" data-l="pt" lang="pt-BR">// pula o corpo quando a stack não subiu</span><span class="cm" data-l="en" lang="en">// skips the body when the stack did not come up</span></button></li>
           <li><button class="linha" type="button" disabled><span data-l="pt" lang="pt-BR">const comServico = (fn: (s: PaymentService) =&gt; Promise&lt;void&gt;) =&gt;</span><span data-l="en" lang="en">const withService = (fn: (s: PaymentService) =&gt; Promise&lt;void&gt;) =&gt;</span></button></li>
           <li><button class="linha" type="button" disabled data-culpada>  async () =&gt; { if (service) await fn(service); };</button></li>
-          <li><button class="linha" type="button" disabled> </button></li>
+          <li><button class="linha" type="button" disabled aria-label="…"> </button></li>
           <li><button class="linha" type="button" disabled><span data-l="pt" lang="pt-BR">it(<span class="st">'confirma o pagamento e baixa o estoque'</span>, comServico(async (s) =&gt; {</span><span data-l="en" lang="en">it(<span class="st">'confirms payment and decrements stock'</span>, withService(async (s) =&gt; {</span></button></li>
           <li><button class="linha" type="button" disabled><span data-l="pt" lang="pt-BR">  const pedido = await s.confirm(<span class="st">'PED-TESTE'</span>);</span><span data-l="en" lang="en">  const order = await s.confirm(<span class="st">'ORD-TEST'</span>);</span></button></li>
           <li><button class="linha" type="button" disabled><span data-l="pt" lang="pt-BR">  expect(pedido.status).toBe(<span class="st">'paid'</span>);</span><span data-l="en" lang="en">  expect(order.status).toBe(<span class="st">'paid'</span>);</span></button></li>
@@ -619,7 +618,6 @@ footer p+p{margin-top:6px}
     </section>
 
     <section id="stack">
-      <p class="rotulo">stack</p>
       <h2 data-l="pt" lang="pt-BR">Com o que eu trabalho</h2>
       <h2 data-l="en" lang="en">What I work with</h2>
       <div class="grupo-stack">
@@ -631,14 +629,14 @@ footer p+p{margin-top:6px}
           <h3 data-l="pt" lang="pt-BR">Backend e web</h3><h3 data-l="en" lang="en">Backend and web</h3>
           <ul><li>NestJS, Fastify, FastAPI</li>
             <li data-l="pt" lang="pt-BR">APIs REST, microsserviços</li><li data-l="en" lang="en">REST APIs, microservices</li>
-            <li>React, Next.js, Tailwind CSS</li>
+            <li>React, Next.js, Angular, Tailwind CSS</li>
             <li data-l="pt" lang="pt-BR">Arquitetura hexagonal</li><li data-l="en" lang="en">Hexagonal architecture</li>
           </ul>
         </div>
         <div>
           <h3 data-l="pt" lang="pt-BR">Dados e infra</h3><h3 data-l="en" lang="en">Data and infrastructure</h3>
           <ul><li>PostgreSQL, Redis, TypeORM</li><li>Docker, Linux, Nginx</li>
-            <li data-l="pt" lang="pt-BR">CI/CD com GitHub Actions</li><li data-l="en" lang="en">CI/CD with GitHub Actions</li>
+            <li data-l="pt" lang="pt-BR">CI/CD com GitHub Actions e Jenkins</li><li data-l="en" lang="en">CI/CD with GitHub Actions and Jenkins</li>
             <li data-l="pt" lang="pt-BR">Monitoramento e alertas</li><li data-l="en" lang="en">Monitoring and alerts</li>
             <li>AWS serverless</li>
           </ul>
@@ -646,7 +644,7 @@ footer p+p{margin-top:6px}
         <div>
           <h3 data-l="pt" lang="pt-BR">Testes</h3><h3 data-l="en" lang="en">Testing</h3>
           <ul>
-            <li>Jest, Vitest, Supertest</li>
+            <li>Jest, Vitest, Playwright</li>
             <li data-l="pt" lang="pt-BR">Python com Selenium</li><li data-l="en" lang="en">Python with Selenium</li>
             <li data-l="pt" lang="pt-BR">Integração com PostgreSQL e Redis de verdade</li><li data-l="en" lang="en">Integration against real PostgreSQL and Redis</li>
             <li data-l="pt" lang="pt-BR">Plano de teste e critério de aceite</li><li data-l="en" lang="en">Test plans and acceptance criteria</li>
@@ -655,7 +653,9 @@ footer p+p{margin-top:6px}
         <div>
           <h3 data-l="pt" lang="pt-BR">IA</h3><h3 data-l="en" lang="en">AI</h3>
           <ul>
-            <li data-l="pt" lang="pt-BR">Agentes de IA com Claude Code</li><li data-l="en" lang="en">AI agents with Claude Code</li>
+            <li data-l="pt" lang="pt-BR">Agentes de IA para programar</li><li data-l="en" lang="en">AI agents for coding</li>
+            <li>Claude Code, Cursor, Copilot, Codex</li>
+            <li>Gemini, Antigravity, Ollama</li>
             <li data-l="pt" lang="pt-BR">LLM com saída estruturada</li><li data-l="en" lang="en">LLMs with structured output</li>
             <li data-l="pt" lang="pt-BR">Embeddings e busca vetorial (Pinecone)</li><li data-l="en" lang="en">Embeddings and vector search (Pinecone)</li>
           </ul>
@@ -671,7 +671,6 @@ footer p+p{margin-top:6px}
     </section>
 
     <section id="certificacoes">
-      <p class="rotulo"><span data-l="pt" lang="pt-BR">formação</span><span data-l="en" lang="en">education</span></p>
       <h2 data-l="pt" lang="pt-BR">Formação e credenciais</h2>
       <h2 data-l="en" lang="en">Education and credentials</h2>
 
@@ -696,15 +695,15 @@ footer p+p{margin-top:6px}
           <p class="cert-t" data-l="pt" lang="pt-BR">Bacharelado em Ciência da Computação</p>
           <p class="cert-t" data-l="en" lang="en">B.S. in Computer Science</p>
           <p class="cert-m">
-            <span data-l="pt" lang="pt-BR">Universidade Cruzeiro do Sul · conclusão em dezembro de 2027</span>
-            <span data-l="en" lang="en">Universidade Cruzeiro do Sul, São Paulo · graduating in December 2027</span>
+            <span data-l="pt" lang="pt-BR">Universidade Cruzeiro do Sul, conclusão em dezembro de 2027</span>
+            <span data-l="en" lang="en">Universidade Cruzeiro do Sul, São Paulo, graduating in December 2027</span>
           </p>
         </li>
         <li>
           <p class="cert-t">AWS Agentic AI Demonstrated</p>
           <p class="cert-m">
-            <span data-l="pt" lang="pt-BR">Amazon Web Services · exame prático · 2026, válida até 2027</span>
-            <span data-l="en" lang="en">Amazon Web Services · hands-on exam · 2026, valid through 2027</span>
+            <span data-l="pt" lang="pt-BR">Amazon Web Services, exame prático em 2026, válida até 2027</span>
+            <span data-l="en" lang="en">Amazon Web Services, hands-on exam in 2026, valid through 2027</span>
             <a class="verif" href="https://www.credly.com/badges/cdd50725-f704-4b10-9688-b5222ad50857" target="_blank" rel="noopener noreferrer"><span data-l="pt" lang="pt-BR">verificar<span class="so-leitor"> a credencial AWS Agentic AI Demonstrated no Credly</span></span><span data-l="en" lang="en">verify<span class="so-leitor"> the AWS Agentic AI Demonstrated credential on Credly</span></span></a>
           </p>
           <ul class="stack-mini">
@@ -714,8 +713,8 @@ footer p+p{margin-top:6px}
         <li>
           <p class="cert-t">AWS Serverless Demonstrated</p>
           <p class="cert-m">
-            <span data-l="pt" lang="pt-BR">Amazon Web Services · exame prático · 2026, válida até 2027</span>
-            <span data-l="en" lang="en">Amazon Web Services · hands-on exam · 2026, valid through 2027</span>
+            <span data-l="pt" lang="pt-BR">Amazon Web Services, exame prático em 2026, válida até 2027</span>
+            <span data-l="en" lang="en">Amazon Web Services, hands-on exam in 2026, valid through 2027</span>
             <a class="verif" href="https://www.credly.com/badges/d7341cce-e143-48cd-b0af-eb91c75a897a" target="_blank" rel="noopener noreferrer"><span data-l="pt" lang="pt-BR">verificar<span class="so-leitor"> a credencial AWS Serverless Demonstrated no Credly</span></span><span data-l="en" lang="en">verify<span class="so-leitor"> the AWS Serverless Demonstrated credential on Credly</span></span></a>
           </p>
           <ul class="stack-mini">
@@ -726,8 +725,8 @@ footer p+p{margin-top:6px}
           <p class="cert-t" data-l="pt" lang="pt-BR">Formação Fullstack em Engenharia de Software</p>
           <p class="cert-t" data-l="en" lang="en">Full-Stack Software Engineering Program</p>
           <p class="cert-m">
-            <span data-l="pt" lang="pt-BR">Rocketseat · 181 horas · 2025</span>
-            <span data-l="en" lang="en">Rocketseat · 181 hours · 2025</span>
+            <span data-l="pt" lang="pt-BR">Rocketseat, 181 horas, 2025</span>
+            <span data-l="en" lang="en">Rocketseat, 181 hours, 2025</span>
             <a class="verif" href="https://app.rocketseat.com.br/certificates/a6152209-f1bb-4cf6-b746-6504ed2329a7" target="_blank" rel="noopener noreferrer"><span data-l="pt" lang="pt-BR">verificar<span class="so-leitor"> o certificado da Formação Fullstack na Rocketseat</span></span><span data-l="en" lang="en">verify<span class="so-leitor"> the Rocketseat Full-Stack program certificate</span></span></a>
           </p>
           <ul class="stack-mini">
@@ -743,15 +742,14 @@ footer p+p{margin-top:6px}
           <!-- Link de verificação entra quando o badge correto for confirmado. -->
           <p class="cert-t">Cyber Threat Management</p>
           <p class="cert-m">
-            <span data-l="pt" lang="pt-BR">Cisco Networking Academy · 2025</span>
-            <span data-l="en" lang="en">Cisco Networking Academy · 2025</span>
+            <span data-l="pt" lang="pt-BR">Cisco Networking Academy, 2025</span>
+            <span data-l="en" lang="en">Cisco Networking Academy, 2025</span>
           </p>
         </li>
       </ul>
     </section>
 
     <section id="contato">
-      <p class="rotulo"><span data-l="pt" lang="pt-BR">contato</span><span data-l="en" lang="en">contact</span></p>
       <h2 data-l="pt" lang="pt-BR">Vamos conversar</h2>
       <h2 data-l="en" lang="en">Get in touch</h2>
 
@@ -761,7 +759,7 @@ footer p+p{margin-top:6px}
         <div class="fecho-acoes">
           <a class="botao cheio" href="mailto:guuga.dev20@gmail.com"><span data-l="pt" lang="pt-BR">Escrever e-mail</span><span data-l="en" lang="en">Send an email</span></a>
           <a class="botao borda" href="https://linkedin.com/in/gustavo-henrick-dev20">LinkedIn</a>
-          <!-- Cada idioma baixa o seu PDF: uma página, links clicáveis. Refeitos em 25/12/2026. -->
+          <!-- Cada idioma baixa o seu PDF: uma página, links clicáveis. Refeitos em 26/12/2026. -->
           <a class="botao borda" data-l="pt" lang="pt-BR" href="gustavo-henrick-curriculo.pdf" download>Currículo em PDF</a>
           <a class="botao borda" data-l="en" lang="en" href="gustavo-henrick-resume.pdf" download>Resume in PDF</a>
         </div>
@@ -789,14 +787,14 @@ footer p+p{margin-top:6px}
     pt:{
       lang:'pt-BR', locale:'pt_BR', botao:'EN', botaoLang:'en',
       rotulo:'Ver esta página em inglês', aviso:'Idioma: português',
-      title:'Gustavo Henrick, Desenvolvedor Backend e Full Stack · Node.js, TypeScript e Python',
+      title:'Gustavo Henrick, Desenvolvedor Backend e Full Stack: Node.js, TypeScript e Python',
       desc:'Desenvolvedor backend e full stack em São Paulo. Trabalho no sistema de caixa de uma grande varejista e construo um sistema de pedidos com IA para lojas de comida. Node.js, TypeScript, NestJS, React, Python e PostgreSQL.',
       ogDesc:'Trabalho no sistema de caixa de uma grande varejista e construo um sistema de pedidos com IA. Aqui tem o que eu já fiz e um caça-bug: um teste que passa e não testa nada.'
     },
     en:{
       lang:'en', locale:'en_US', botao:'PT', botaoLang:'pt-BR',
       rotulo:'View this page in Portuguese', aviso:'Language: English',
-      title:'Gustavo Henrick, Software Engineer, Backend and Full Stack · Node.js, TypeScript, and Python',
+      title:'Gustavo Henrick, Software Engineer, Backend and Full Stack: Node.js, TypeScript, and Python',
       desc:'Software engineer in São Paulo, Brazil, backend and full stack. I work on the point-of-sale system of a major retailer and build an ordering system with AI for food shops. Node.js, TypeScript, NestJS, React, Python, and PostgreSQL.',
       ogDesc:'I work on the point-of-sale system of a major retailer and build an ordering system with AI. Here is what I have done, plus a bug hunt: a test that passes and tests nothing.'
     }
@@ -1091,7 +1089,7 @@ footer p+p{margin-top:6px}
   function montaCaso(c){
     var out='';
     for(var i=0;i<c.pt.length;i++){
-      out+='<li><button class="linha" type="button"'+(c.culp.indexOf(i)>=0?' data-culpada':'')+'>'
+      out+='<li><button class="linha" type="button"'+(c.culp.indexOf(i)>=0?' data-culpada':'')+(c.pt[i]?'':' aria-label="…"')+'>'
          + parIdioma(c.pt[i]||' ',c.en[i]||' ')+'</button></li>';
     }
     document.getElementById('codigo').innerHTML=out;
