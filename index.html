@@ -511,23 +511,23 @@ footer p+p{margin-top:6px}
         </p>
         <h3 data-l="pt" lang="pt-BR">Sistema de pedidos para lojas de comida</h3>
         <h3 data-l="en" lang="en">Ordering system for food shops</h3>
-        <p data-l="pt" lang="pt-BR">Cardápio online com Pix, painel da loja, estoque e um robô que atende no WhatsApp, para muitas lojas ao mesmo tempo. Cada loja só enxerga os próprios dados, e isso fica garantido dentro do PostgreSQL, com Row-Level Security.</p>
-        <p data-l="en" lang="en">An online menu with Pix payments, a shop dashboard, inventory, and an assistant that answers on WhatsApp, for many shops at once. Each shop only sees its own data, and PostgreSQL itself guarantees that, with Row-Level Security.</p>
+        <p data-l="pt" lang="pt-BR">Cardápio online com Pix, painel da loja, estoque e um robô que atende no WhatsApp, para muitas lojas ao mesmo tempo. O servidor é uma API REST em NestJS. Cada loja só enxerga os próprios dados, e isso fica garantido dentro do PostgreSQL, com Row-Level Security. Um vigia confere o sistema a cada minuto, religa o que caiu e me avisa no Telegram.</p>
+        <p data-l="en" lang="en">An online menu with Pix payments, a shop dashboard, inventory, and an assistant that answers on WhatsApp, for many shops at once. The server is a REST API in NestJS. Each shop only sees its own data, and PostgreSQL itself guarantees that, with Row-Level Security. A watchdog checks the system every minute, restarts what went down, and alerts me on Telegram.</p>
         <p class="nums">
           <span data-l="pt" lang="pt-BR">Em testes. A primeira loja deve entrar em 2027.</span>
           <span data-l="en" lang="en">In testing. The first shop should start in 2027.</span>
         </p>
         <div class="ia-box">
           <p class="ia-rotulo"><span data-l="pt" lang="pt-BR">ia no produto</span><span data-l="en" lang="en">ai in the product</span></p>
-          <p data-l="pt" lang="pt-BR">A IA conversa bem, mas às vezes inventa um preço com toda a certeza do mundo. A saída foi separar as coisas: ela entende o que a pessoa quer, e quem responde preço, estoque e pagamento é o código, com o que está no banco.</p>
-          <p data-l="en" lang="en">The AI talks well, but sometimes it makes up a price with total confidence. The way out was to split the work: it understands what the person wants, and the code answers price, stock, and payment from the database.</p>
+          <p data-l="pt" lang="pt-BR">A IA conversa bem, mas às vezes inventa um preço com toda a certeza do mundo. A saída foi separar as coisas: o LLM entende o que a pessoa quer, e quem responde preço, estoque e pagamento é o código, com o que está no banco.</p>
+          <p data-l="en" lang="en">The AI talks well, but sometimes it makes up a price with total confidence. The way out was to split the work: the LLM understands what the person wants, and the code answers price, stock, and payment from the database.</p>
         </div>
         <div class="ia-box">
           <p class="ia-rotulo"><span data-l="pt" lang="pt-BR">como eu programo</span><span data-l="en" lang="en">how I code</span></p>
-          <p data-l="pt" lang="pt-BR">Uso agentes de IA, e eles escrevem boa parte do código. Um escreve, e outro revisa sem ter escrito. Eu decido o que o sistema faz, testo como se fosse o dono da loja e escolho o que entra.</p>
-          <p data-l="en" lang="en">I use AI agents, and they write much of the code. One writes, and another reviews without having written it. I decide what the system does, test it as if I owned the shop, and choose what gets in.</p>
+          <p data-l="pt" lang="pt-BR">Uso agentes de IA, no Claude Code, e eles escrevem boa parte do código. Um escreve, e outro revisa sem ter escrito. Eu decido o que o sistema faz, testo como se fosse o dono da loja e escolho o que entra.</p>
+          <p data-l="en" lang="en">I use AI agents, in Claude Code, and they write much of the code. One writes, and another reviews without having written it. I decide what the system does, test it as if I owned the shop, and choose what gets in.</p>
         </div>
-        <ul class="stack-mini"><li>NestJS</li><li>TypeScript</li><li>TypeORM</li><li>PostgreSQL</li><li>Redis</li><li>Next.js</li><li>React</li><li>Docker</li><li>GitHub Actions</li></ul>
+        <ul class="stack-mini"><li>NestJS</li><li>TypeScript</li><li>TypeORM</li><li>PostgreSQL</li><li>Redis</li><li>Next.js</li><li>React</li><li>Docker</li><li>GitHub Actions</li><li>LLM</li></ul>
       </article>
     </section>
 
@@ -611,44 +611,46 @@ footer p+p{margin-top:6px}
       <div class="grupo-stack">
         <div>
           <h3 data-l="pt" lang="pt-BR">Linguagens</h3><h3 data-l="en" lang="en">Languages</h3>
-          <ul><li>TypeScript</li><li>JavaScript / Node.js 22</li><li>Python</li><li>SQL</li></ul>
+          <ul><li>TypeScript</li><li>JavaScript / Node.js</li><li>Python</li><li>SQL</li></ul>
         </div>
         <div>
           <h3 data-l="pt" lang="pt-BR">Backend e web</h3><h3 data-l="en" lang="en">Backend and web</h3>
-          <ul><li>NestJS, Fastify</li><li>APIs REST</li><li>TypeORM</li><li>React, Next.js</li>
+          <ul><li>NestJS, Fastify, FastAPI</li>
+            <li data-l="pt" lang="pt-BR">APIs REST, microsserviços</li><li data-l="en" lang="en">REST APIs, microservices</li>
+            <li>React, Next.js, Tailwind CSS</li>
             <li data-l="pt" lang="pt-BR">Arquitetura hexagonal</li><li data-l="en" lang="en">Hexagonal architecture</li>
           </ul>
         </div>
         <div>
           <h3 data-l="pt" lang="pt-BR">Dados e infra</h3><h3 data-l="en" lang="en">Data and infrastructure</h3>
-          <ul><li>PostgreSQL</li><li>Redis</li><li>Docker</li>
-            <li data-l="pt" lang="pt-BR">GitHub Actions</li><li data-l="en" lang="en">GitHub Actions</li>
+          <ul><li>PostgreSQL, Redis, TypeORM</li><li>Docker, Linux, Nginx</li>
+            <li data-l="pt" lang="pt-BR">CI/CD com GitHub Actions</li><li data-l="en" lang="en">CI/CD with GitHub Actions</li>
+            <li data-l="pt" lang="pt-BR">Monitoramento e alertas</li><li data-l="en" lang="en">Monitoring and alerts</li>
+            <li>AWS serverless</li>
           </ul>
         </div>
         <div>
-          <h3 data-l="pt" lang="pt-BR">Estratégia e automação de teste</h3><h3 data-l="en" lang="en">Test strategy and automation</h3>
-          <ul>
-            <li data-l="pt" lang="pt-BR">Plano de teste, critério de aceite, escopo de regressão</li><li data-l="en" lang="en">Test planning, acceptance criteria, regression scope</li>
-            <li data-l="pt" lang="pt-BR">Python com Selenium</li><li data-l="en" lang="en">Python with Selenium</li>
-            <li data-l="pt" lang="pt-BR">Editor próprio de cenários de teste</li><li data-l="en" lang="en">Custom editor for test scenarios</li>
-            <li data-l="pt" lang="pt-BR">Integração com SSH, SQLite e SQL</li><li data-l="en" lang="en">SSH, SQLite, and SQL integration</li>
-            <li data-l="pt" lang="pt-BR">Chrome DevTools Protocol, validação em tela</li><li data-l="en" lang="en">Chrome DevTools Protocol, on-screen validation</li>
-          </ul>
-        </div>
-        <div>
-          <h3 data-l="pt" lang="pt-BR">Teste de código</h3><h3 data-l="en" lang="en">Code testing</h3>
+          <h3 data-l="pt" lang="pt-BR">Testes</h3><h3 data-l="en" lang="en">Testing</h3>
           <ul>
             <li>Jest, Vitest, Supertest</li>
-            <li>@nestjs/testing</li>
-            <li data-l="pt" lang="pt-BR">Integração contra Postgres e Redis reais</li><li data-l="en" lang="en">Integration against real Postgres and Redis</li>
-            <li data-l="pt" lang="pt-BR">Concorrência e integridade transacional</li><li data-l="en" lang="en">Concurrency and transactional integrity</li>
+            <li data-l="pt" lang="pt-BR">Python com Selenium</li><li data-l="en" lang="en">Python with Selenium</li>
+            <li data-l="pt" lang="pt-BR">Integração com PostgreSQL e Redis de verdade</li><li data-l="en" lang="en">Integration against real PostgreSQL and Redis</li>
+            <li data-l="pt" lang="pt-BR">Plano de teste e critério de aceite</li><li data-l="en" lang="en">Test plans and acceptance criteria</li>
+          </ul>
+        </div>
+        <div>
+          <h3 data-l="pt" lang="pt-BR">IA</h3><h3 data-l="en" lang="en">AI</h3>
+          <ul>
+            <li data-l="pt" lang="pt-BR">Agentes de IA com Claude Code</li><li data-l="en" lang="en">AI agents with Claude Code</li>
+            <li data-l="pt" lang="pt-BR">LLM com saída estruturada</li><li data-l="en" lang="en">LLMs with structured output</li>
+            <li data-l="pt" lang="pt-BR">Embeddings e busca vetorial (Pinecone)</li><li data-l="en" lang="en">Embeddings and vector search (Pinecone)</li>
           </ul>
         </div>
         <div>
           <h3 data-l="pt" lang="pt-BR">Fluxo de trabalho</h3><h3 data-l="en" lang="en">Ways of working</h3>
           <ul>
-            <li>Scrum</li><li>Jira</li><li>Bitbucket</li>
-            <li data-l="pt" lang="pt-BR">Code review</li><li data-l="en" lang="en">Code review</li>
+            <li>Scrum, Jira</li><li>Git, Bitbucket, GitHub</li>
+            <li data-l="pt" lang="pt-BR">Revisão de código</li><li data-l="en" lang="en">Code review</li>
           </ul>
         </div>
       </div>
