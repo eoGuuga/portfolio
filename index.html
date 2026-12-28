@@ -426,8 +426,8 @@ footer p+p{margin-top:6px}
       <p data-l="pt" lang="pt-BR">Sou desenvolvedor backend e trabalho no sistema de caixa de uma grande varejista, pela Diebold Nixdorf. Lá eu faço duas coisas. Uma é desenvolver: reescrevi como microsserviço uma parte da venda que tem mais de dez anos, sem mudar nada para quem opera o caixa. A outra é automatizar os testes.</p>
       <p data-l="en" lang="en">I’m a backend developer working on the point-of-sale system of a major Brazilian retailer, through Diebold Nixdorf. I do two things there. One is development: I rewrote a part of the sale that is more than ten years old as a microservice, without changing anything for the cashier. The other is test automation.</p>
 
-      <p data-l="pt" lang="pt-BR">Testar uma versão inteira do caixa na mão levava mais ou menos uma semana. Fiz a ferramenta que repete esses testes, e hoje o pessoal do QA monta os próprios sem precisar programar. Fiz também os testes do sistema que a matriz e as lojas usam. Eles rodam de madrugada, e de manhã o resultado já está pronto.</p>
-      <p data-l="en" lang="en">Testing a whole version of the register by hand took about a week. I built the tool that repeats those tests, and today the QA team puts together its own without coding. I also built the tests for the system that head office and the stores use. They run overnight, and by morning the results are ready.</p>
+      <p data-l="pt" lang="pt-BR">Testar uma versão inteira do caixa na mão levava mais ou menos uma semana. Fiz a ferramenta que repete esses testes, e hoje o pessoal do QA monta os próprios sem precisar programar. Fiz também os testes do sistema que a matriz e as lojas usam. Uma parte roda sozinha de madrugada, e de manhã o resultado já está pronto.</p>
+      <p data-l="en" lang="en">Testing a whole version of the register by hand took about a week. I built the tool that repeats those tests, and today the QA team puts together its own without coding. I also built the tests for the system that head office and the stores use. Part of them runs on its own overnight, and by morning the results are ready.</p>
 
       <p data-l="pt" lang="pt-BR">Fora do trabalho, tenho um projeto meu: um sistema de pedidos para lojas de comida, com cardápio online, Pix e um robô de WhatsApp com IA. Antes de trabalhar com software, cuidei dos produtos e do dinheiro de uma doceria. Ajuda muito conhecer o outro lado do balcão.</p>
       <p data-l="en" lang="en">Outside work I have a project of my own: an ordering system for food shops, with an online menu, Pix payments and a WhatsApp assistant that uses AI. Before I worked with software I managed the products and the money of a small sweets shop. It helps a lot to know the other side of the counter.</p>
@@ -450,11 +450,11 @@ footer p+p{margin-top:6px}
         </p>
         <h3 data-l="pt" lang="pt-BR">Uma parte antiga da venda, refeita como microsserviço</h3>
         <h3 data-l="en" lang="en">An old part of the sale, rebuilt as a microservice</h3>
-        <p data-l="pt" lang="pt-BR">Essa parte tem mais de dez anos e continua em produção nas lojas de uma grande varejista. Reescrevi um trecho dela como microsserviço, em Node.js, TypeScript e Fastify. São as APIs REST que identificam o cliente, registram e cancelam item, somam a compra e fecham a venda. As regras ficam separadas do banco e da tela (arquitetura hexagonal), e a tela do caixa, em Angular, passou a chamar essas APIs.</p>
-        <p data-l="en" lang="en">This part is more than ten years old and still in production in the stores of a major Brazilian retailer. I rewrote a piece of it as a microservice in Node.js, TypeScript, and Fastify. These are the REST APIs that identify the customer, register and cancel items, add up the purchase, and close the sale. The rules are kept apart from the database and the screen (hexagonal architecture), and the register screen, in Angular, now calls those APIs.</p>
-        <p data-l="pt" lang="pt-BR">A regra era trocar tudo por dentro sem mudar nada para quem opera o caixa. Por isso comparei a tela antiga com a nova, lado a lado, e cobri o serviço com testes unitários e testes de API. Cada mudança no caixa passa pela revisão de colegas antes de entrar.</p>
-        <p data-l="en" lang="en">The rule was to change everything inside without changing anything for the cashier. So I compared the old screen and the new one side by side, and covered the service with unit tests and API tests. Every change to the register is reviewed by teammates before it gets in.</p>
-        <ul class="stack-mini"><li>Node.js</li><li>TypeScript</li><li>Fastify</li><li>Angular</li><li>PostgreSQL</li><li>Redis</li><li>Docker</li><li>Jest</li></ul>
+        <p data-l="pt" lang="pt-BR">Essa parte tem mais de dez anos e continua em produção nas lojas de uma grande varejista. Reescrevi um trecho dela como microsserviço, em Node.js, TypeScript e Fastify, lendo e mudando também o C# do sistema antigo. São as APIs REST que identificam o cliente, registram e cancelam item, somam a compra e fecham a venda. As regras ficam separadas do banco e da tela (arquitetura hexagonal), e a tela do caixa, em Angular, passou a chamar essas APIs. O serviço novo já funciona em algumas lojas.</p>
+        <p data-l="en" lang="en">This part is more than ten years old and still in production in the stores of a major Brazilian retailer. I rewrote a piece of it as a microservice in Node.js, TypeScript, and Fastify, reading and changing the C# of the old system along the way. These are the REST APIs that identify the customer, register and cancel items, add up the purchase, and close the sale. The rules are kept apart from the database and the screen (hexagonal architecture), and the register screen, in Angular, now calls those APIs. The new service already runs in some stores.</p>
+        <p data-l="pt" lang="pt-BR">A regra era trocar tudo por dentro sem mudar nada para quem opera o caixa. Por isso comparei a tela antiga com a nova, lado a lado, e cobri o serviço com testes unitários e testes de API. Cada mudança no caixa passa pela revisão de colegas antes de entrar, e eu também reviso o código deles.</p>
+        <p data-l="en" lang="en">The rule was to change everything inside without changing anything for the cashier. So I compared the old screen and the new one side by side, and covered the service with unit tests and API tests. Every change to the register is reviewed by teammates before it gets in, and I review their code too.</p>
+        <ul class="stack-mini"><li>Node.js</li><li>TypeScript</li><li>Fastify</li><li>C#</li><li>Angular</li><li>PostgreSQL</li><li>Redis</li><li>Docker</li><li>Jest</li></ul>
       </article>
 
       <article class="cartao">
@@ -476,9 +476,9 @@ footer p+p{margin-top:6px}
         </p>
         <h3 data-l="pt" lang="pt-BR">Os testes que rodam de madrugada</h3>
         <h3 data-l="en" lang="en">The tests that run overnight</h3>
-        <p data-l="pt" lang="pt-BR">Depois fiz os testes de regressão do sistema web de retaguarda, onde a matriz e as lojas fazem cadastro e tiram relatório. São mais de 1.200 testes ponta a ponta, em Playwright e TypeScript. A maior parte roda toda madrugada, e de manhã o resultado já está no Jira. Eles pegam o erro antes de a versão chegar à loja.</p>
-        <p data-l="en" lang="en">Then I built the regression tests for the back-office web system, where head office and the stores keep their records and pull reports. That’s more than 1,200 end-to-end tests in Playwright and TypeScript. Most of them run every night, and by morning the results are in Jira. They catch the error before the version gets to the store.</p>
-        <ul class="stack-mini"><li>Playwright</li><li>TypeScript</li><li>Jenkins</li><li>Docker</li><li>Jira</li></ul>
+        <p data-l="pt" lang="pt-BR">Depois fiz os testes de regressão do sistema web de retaguarda, onde a matriz e as lojas fazem cadastro e tiram relatório. São mais de 1.200 testes ponta a ponta, em Playwright e TypeScript. Criei no Jenkins a rotina que roda toda madrugada os que só consultam dados e manda o resultado ao Zephyr, no Jira. Eles pegam o erro antes de a versão chegar à loja.</p>
+        <p data-l="en" lang="en">Then I built the regression tests for the back-office web system, where head office and the stores keep their records and pull reports. That’s more than 1,200 end-to-end tests in Playwright and TypeScript. I created the Jenkins job that runs the read-only ones every night and sends the results to Zephyr, in Jira. They catch the error before the version gets to the store.</p>
+        <ul class="stack-mini"><li>Playwright</li><li>TypeScript</li><li>Jenkins</li><li>Docker</li><li>Jira</li><li>Zephyr</li></ul>
       </article>
 
       <div class="privado">
@@ -623,7 +623,7 @@ footer p+p{margin-top:6px}
       <div class="grupo-stack">
         <div>
           <h3 data-l="pt" lang="pt-BR">Linguagens</h3><h3 data-l="en" lang="en">Languages</h3>
-          <ul><li>TypeScript</li><li>JavaScript / Node.js</li><li>Python</li><li>SQL</li></ul>
+          <ul><li>TypeScript</li><li>JavaScript / Node.js</li><li>Python</li><li>C#</li><li>SQL</li></ul>
         </div>
         <div>
           <h3 data-l="pt" lang="pt-BR">Backend e web</h3><h3 data-l="en" lang="en">Backend and web</h3>
@@ -663,7 +663,7 @@ footer p+p{margin-top:6px}
         <div>
           <h3 data-l="pt" lang="pt-BR">Fluxo de trabalho</h3><h3 data-l="en" lang="en">Ways of working</h3>
           <ul>
-            <li>Scrum, Jira</li><li>Git, Bitbucket, GitHub</li>
+            <li>Scrum, Jira, Zephyr</li><li>Git, Bitbucket, GitHub</li>
             <li data-l="pt" lang="pt-BR">Revisão de código</li><li data-l="en" lang="en">Code review</li>
           </ul>
         </div>
